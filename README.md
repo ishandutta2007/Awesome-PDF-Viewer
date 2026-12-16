@@ -147,6 +147,11 @@ Below are the most prominent, active open-source PDF viewers, rendering engines,
 - **Architecture**: GNOME Desktop Reference Document Viewer
 - **Overview**: The standard default document viewer for the GNOME desktop environment. Supports PDF, PostScript, DjVu, TIFF, and DVI. Features clean system integration, table-of-contents navigation, text selection, basic form filling, and PDF presentation mode.
 
+### 16. [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) [![GitHub_Stars](https://img.shields.io/github/stars/intbot/ng2-pdfjs-viewer?style=social&color=white)](https://github.com/intbot/ng2-pdfjs-viewer/stargazers)
+- **License**: Apache-2.0 | **Primary Language**: TypeScript / Angular
+- **Architecture**: Angular Component Wrapping the PDF.js Viewer
+- **Overview**: An Angular component that embeds Mozilla's PDF.js 6 viewer and controls it through inputs and events, covering annotations, form filling, search, printing, theming and read-aloud. Supports Angular 16 to 22.
+
 ---
 
 ## 📊 Architectural &amp; Feature Comparison Matrix
@@ -168,6 +173,7 @@ Below are the most prominent, active open-source PDF viewers, rendering engines,
 | **Okular** | Poppler / Qt | Linux / Win / macOS | ~50MB | ✅ Surpasses Adobe | ❌ Native Desktop | Cross-platform multi-format reader with advanced annotations |
 | **ngx-extended-pdf-viewer** | PDF.js | Web (Angular Framework) | ~4MB Bundle | ✅ Complete Forms/UI | ✅ Angular Component | Enterprise Angular web apps requiring turnkey PDF viewer UI |
 | **Evince** | Poppler | Linux (GNOME) | ~20MB | ⚠️ Basic Forms/Notes | ❌ GNOME Native | Standard GNOME desktop document reading and printing |
+| **ng2-pdfjs-viewer** | PDF.js | Web (Angular Framework) | ~9MB Package | ✅ Annotations &amp; Forms | ✅ Angular Component | Angular apps that want the PDF.js viewer UI driven by inputs and events |
 
 ---
 
